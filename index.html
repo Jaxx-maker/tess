@@ -1,0 +1,350 @@
+from textwrap import dedent
+
+html_content = dedent("""
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaxx Store - Auto Order</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: #fff;
+    }
+
+    header {
+      background: linear-gradient(90deg, #111, #1a1a1a);
+      padding: 30px 20px;
+      text-align: center;
+      border-bottom: 2px solid gold;
+      box-shadow: 0 0 20px gold;
+    }
+
+    header h1 {
+      color: gold;
+      font-size: 36px;
+      text-shadow: 0 0 10px gold;
+    }
+
+    header p {
+      color: #ccc;
+      margin-top: 10px;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .contact-bar a {
+      text-decoration: none;
+      background: gold;
+      color: #000;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .contact-bar a:hover {
+      background: #fff2a8;
+      transform: scale(1.05);
+    }
+
+    .container {
+      width: 95%;
+      max-width: 1300px;
+      margin: 30px auto;
+    }
+
+    .category {
+      margin-bottom: 40px;
+      background: #111;
+      border: 1px solid gold;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(255,215,0,0.3);
+    }
+
+    .category-title {
+      background: gold;
+      color: #000;
+      padding: 15px 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 14px;
+      padding: 18px;
+      transition: 0.3s;
+      box-shadow: 0 0 10px rgba(255,215,0,0.15);
+    }
+
+    .card:hover {
+      border-color: gold;
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(255,215,0,0.5);
+    }
+
+    .card h3 {
+      color: gold;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .card ul {
+      list-style: none;
+      margin-bottom: 15px;
+    }
+
+    .card ul li {
+      padding: 6px 0;
+      border-bottom: 1px solid #333;
+      color: #ddd;
+    }
+
+    .order-btn {
+      display: inline-block;
+      text-decoration: none;
+      background: gold;
+      color: #000;
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-weight: bold;
+      width: 100%;
+      text-align: center;
+    }
+
+    .warning {
+      color: #ffcc00;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      border-top: 1px solid gold;
+      margin-top: 40px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>JAXX STORE</h1>
+  <p>Website Auto Order Premium Gaming Store</p>
+
+  <div class="contact-bar">
+    <a href="https://wa.me/62882008882411" target="_blank">WhatsApp Order</a>
+    <a href="https://t.me/OfficialJaxx" target="_blank">Telegram</a>
+    <a href="https://wa.me/628977107940" target="_blank">WhatsApp CS</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="category">
+    <div class="category-title">🔥 MOBILE LEGENDS (MLBB) ANDROID</div>
+    <div class="product-grid">
+      <div class="card">
+        <h3>Morella MLBB</h3>
+        <ul>
+          <li>3 Hari — Rp30.000</li>
+          <li>7 Hari — Rp50.000</li>
+          <li>30 Hari — Rp100.000</li>
+          <li>60 Hari — Rp180.000</li>
+          <li>90 Hari — Rp270.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+
+      <div class="card">
+        <h3>Pulse MLBB</h3>
+        <ul>
+          <li>3 Hari — Rp30.000</li>
+          <li>7 Hari — Rp50.000</li>
+          <li>30 Hari — Rp100.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="category">
+    <div class="category-title">🔥 FREE FIRE iOS (iPhone)</div>
+    <div class="product-grid">
+      <div class="card">
+        <h3>Fluorite iOS</h3>
+        <ul>
+          <li>1 Hari — Rp50.000</li>
+          <li>7 Hari — Rp180.000</li>
+          <li>30 Hari — Rp350.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+
+      <div class="card">
+        <h3>Gbox / Esign</h3>
+        <ul>
+          <li>1 Tahun — Rp110.000</li>
+        </ul>
+        <p class="warning">⚠ Warranty 30 Hari</p>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="category">
+    <div class="category-title">🔥 FREE FIRE ANDROID</div>
+    <div class="product-grid">
+      <div class="card">
+        <h3>Drip Non Root</h3>
+        <ul>
+          <li>1 Hari — Rp30.000</li>
+          <li>3 Hari — Rp50.000</li>
+          <li>7 Hari — Rp100.000</li>
+          <li>15 Hari — Rp150.000</li>
+          <li>30 Hari — Rp250.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+
+      <div class="card">
+        <h3>Drip Root</h3>
+        <ul>
+          <li>1 Hari — Rp40.000</li>
+          <li>7 Hari — Rp100.000</li>
+          <li>30 Hari — Rp250.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+
+      <div class="card">
+        <h3>Pato Team (No Root)</h3>
+        <ul>
+          <li>3 Hari — Rp60.000</li>
+          <li>7 Hari — Rp120.000</li>
+          <li>15 Hari — Rp180.000</li>
+          <li>30 Hari — Rp280.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="category">
+    <div class="category-title">🎱 8 BALL POOL</div>
+    <div class="product-grid">
+      <div class="card">
+        <h3>AIM X 8BP Android</h3>
+        <ul>
+          <li>1 Hari — Rp25.000</li>
+          <li>3 Hari — Rp50.000</li>
+          <li>7 Hari — Rp90.000</li>
+          <li>15 Hari — Rp130.000</li>
+          <li>30 Hari — Rp200.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+
+      <div class="card">
+        <h3>GBD 8BP iOS</h3>
+        <ul>
+          <li>1 Hari — Rp50.000</li>
+          <li>7 Hari — Rp130.000</li>
+          <li>30 Hari — Rp240.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="category">
+    <div class="category-title">⚡ DELTA FORCE MOBILE</div>
+    <div class="product-grid">
+      <div class="card">
+        <h3>AORUS Delta Force Mobile</h3>
+        <ul>
+          <li>1 Hari — Rp65.000</li>
+          <li>7 Hari — Rp280.000</li>
+          <li>30 Hari — Rp520.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+
+      <div class="card">
+        <h3>NINJA DFM Root</h3>
+        <ul>
+          <li>1 Hari — Rp40.000</li>
+          <li>7 Hari — Rp135.000</li>
+          <li>30 Hari — Rp280.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="category">
+    <div class="category-title">🎯 CALL OF DUTY MOBILE</div>
+    <div class="product-grid">
+      <div class="card">
+        <h3>Morella Android</h3>
+        <ul>
+          <li>3 Hari — Rp50.000</li>
+          <li>7 Hari — Rp120.000</li>
+          <li>30 Hari — Rp180.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+
+      <div class="card">
+        <h3>Cloud iOS</h3>
+        <ul>
+          <li>1 Hari — Rp50.000</li>
+          <li>7 Hari — Rp170.000</li>
+          <li>30 Hari — Rp350.000</li>
+        </ul>
+        <a class="order-btn" href="https://wa.me/62882008882411">Order Sekarang</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Jaxx Store - All Rights Reserved</p>
+  <p>WhatsApp Order: 62882008882411 | WhatsApp CS: 628977107940 | Telegram: @OfficialJaxx</p>
+</footer>
+
+</body>
+</html>
+""")
+
+path = "/mnt/data/jaxx_store_auto_order.html"
+with open(path, "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+print(path)
